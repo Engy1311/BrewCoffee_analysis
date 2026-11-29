@@ -1,0 +1,13 @@
+ProductID,ProductName,Category,Price,UnitCost
+1,Espresso,Coffee,2.5,0.6
+2,Latte,Coffee,3.8,0.9
+3,Cappuccino,Coffee,3.6,0.85
+4,Americano,Coffee,3.0,0.7
+5,Green Tea,Tea,2.8,0.5
+6,Chai Latte,Tea,3.9,1.0
+7,Iced Latte,Cold Drinks,4.2,1.0
+8,Cold Brew,Cold Drinks,4.5,1.1
+9,Lemon Mint,Cold Drinks,3.5,0.8
+10,Croissant,Bakery,3.2,1.2
+11,Blueberry Muffin,Bakery,3.0,1.1
+12,Cheesecake Slice,Bakery,4.8,1.8
